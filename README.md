@@ -1,20 +1,22 @@
-# Josh Lara
+# Hey, I'm Josh 👋
 
-Software Engineer at Honeywell Aerospace.<br>
-Phoenix, Arizona.
-
-<br>
-
-**Previously**<br>
-Software Engineering at California State University San Marcos.<br>
-Founder of [SKALE](https://skale-csusm.netlify.app/).
-
-**Tools**<br>
-TypeScript, React, Next.js, Python, Go, AWS
-
-**Away from the keyboard**<br>
-The gym, new places, and the next favorite song.
+I'm a software engineer at Honeywell Aerospace, based in sunny Phoenix ☀️
 
 <br>
 
-[Portfolio](https://joshlara.vercel.app)&emsp;[LinkedIn](https://www.linkedin.com/in/josh-laraa/)&emsp;[Email](mailto:joshualara9087@gmail.com)
+✈️&ensp;Writing software in aerospace<br>
+🎓&ensp;Studied Software Engineering at Cal State San Marcos<br>
+🚀&ensp;Started [SKALE](https://skale-csusm.netlify.app/), a community for engineering students<br>
+🧰&ensp;Usually in TypeScript, React, Python, or Go
+
+<br>
+
+### When I'm not coding
+
+🏋️ At the gym&emsp;🗺️ Somewhere new&emsp;🎧 Replaying a new favorite song
+
+<br>
+
+### Say hi
+
+[Portfolio](https://joshlara.vercel.app)&ensp;·&ensp;[LinkedIn](https://www.linkedin.com/in/josh-laraa/)&ensp;·&ensp;[Email](mailto:joshualara9087@gmail.com)
